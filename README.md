@@ -4,15 +4,20 @@ Banka müşterilerinin hizmeti bırakma (churn) riskini tahmin eden, kararların
 açıklayan ve FastAPI + Docker ile servis olarak sunan uçtan uca bir makine öğrenmesi projesi.
 
 ## Veri
-Kaggle [Bank Customer Churn](https://www.kaggle.com/datasets/kmalit/bank-customer-churn-prediction)
-veri seti: 10.000 müşteri, hedef değişken `Exited`. Sınıf dağılımı yaklaşık %80 kalan / %20 ayrılan.
-Veri büyük olasılıkla sentetiktir (düzgün maaş dağılımı, bazı segmentlerde %100 churn), bu yüzden
-sonuçlar gerçek banka verisine doğrudan genellenmemelidir.
+Kaggle'daki [Predicting Churn for Bank Customers](https://www.kaggle.com/datasets/adammaus/predicting-churn-for-bank-customers/data)
+veri seti (`Churn_Modelling.csv`): 10.000 müşteri, 14 sütun, hedef değişken `Exited`.
+Sınıf dağılımı yaklaşık %80 kalan / %20 ayrılan. Veri büyük olasılıkla sentetiktir
+(düzgün maaş dağılımı, bazı segmentlerde %100 churn), bu yüzden sonuçlar gerçek banka
+verisine doğrudan genellenmemelidir.
+
+Veri repoya eklenmemiştir. Notebook'ları çalıştırmak için dosyayı yukarıdaki sayfadan indirip
+`data/raw/Churn_Modelling.csv` yoluna yerleştirin. Notebook'lar bu dosyayı okuyup
+`data/processed/churn_clean.csv` üretir.
 
 ## Yöntem
 | Aşama | Notebook | İçerik |
 |---|---|---|
-| Veri inceleme ve temizlik | `01_...` | Eksik/tekrar kontrolü, hassas ve işe yaramaz sütunların çıkarılması |
+| Veri inceleme ve temizlik | `01_data_inspection_and_cleaning` | Eksik/tekrar kontrolü, hassas ve işe yaramaz sütunların çıkarılması |
 | EDA | `02_eda` | Churn ile ilişkiler, `NumOfProducts` için U şeklinde ilişki |
 | Özellik mühendisliği | `03_feature_engineering` | One-hot encoding, `zero_balance`, stratified split |
 | Baseline modeller | `04_baseline_models` | Dummy ve Lojistik Regresyon |
