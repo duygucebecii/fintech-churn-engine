@@ -35,6 +35,9 @@ modelden çıkarıldı.
 | Precision (eşik 0.5) | 0.0000 | 0.5859 | 0.7866 |
 | Recall (eşik 0.5) | 0.0000 | 0.1843 | 0.4889 |
 
+Eşik 0.5'te XGBoost, ayrılan müşterilerin yaklaşık yarısını yakalıyor (Recall 0.49) ve verdiği
+uyarıların yaklaşık %79'u doğru çıkıyor (Precision 0.79).
+
 PR-AUC için rastgele sıralama seviyesi taban orandır (0.2035). XGBoost, Lojistik Regresyon'a göre
 belirgin biçimde daha iyi sıralama yapıyor.
 
