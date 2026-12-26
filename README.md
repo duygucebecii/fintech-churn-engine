@@ -59,6 +59,16 @@ curl -X POST http://127.0.0.1:8000/predict \
 Geçersiz girdiler (örneğin `Age: -5`) model çalışmadan 422 ile reddedilir. Etkileşimli
 dokümantasyon: `http://127.0.0.1:8000/docs`.
 
+## Proje yapısı
+```
+fintech-churn-engine/
+├── notebooks/      # Analiz ve modelleme (veri inceleme → SHAP)
+├── app/            # FastAPI servisi (main.py, schemas.py)
+├── models/         # Eğitilmiş XGBoost modeli ve sütun listesi
+├── Dockerfile      # Servisin konteyner tarifi
+└── requirements.txt
+```
+
 ## Çalıştırma
 **Docker ile:**
 ```bash
